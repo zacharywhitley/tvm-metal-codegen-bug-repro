@@ -1,8 +1,7 @@
 # TVM 0.25 Metal codegen bug — minimum reproducer
 
 Companion repo for the Apache TVM issue at
-`https://github.com/apache/tvm/issues/<ID>` (link updated once the
-issue is filed).
+https://github.com/apache/tvm/issues/20157.
 
 ## What this is
 
